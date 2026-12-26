@@ -4,7 +4,7 @@ I'm a computer science student at Texas Tech University, graduating in May 2029.
 
 **I'm looking for a Summer 2027 software engineering internship.**
 
-[Message me on LinkedIn](https://www.linkedin.com/in/rohan-raigaga)
+[See my portfolio](https://rohan-raigaga.vercel.app) | [Message me on LinkedIn](https://www.linkedin.com/in/rohan-raigaga) | [Read my resume](https://rohan-raigaga.vercel.app/Rohan-Raigaga-Resume.pdf)
 
 ## Projects
 
